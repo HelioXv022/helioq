@@ -55,6 +55,9 @@ exp.logical_error_rate(shots=2000, seed=0, decode=False)  # about 0.06
 
 `python examples/repetition_code_threshold.py` prints logical error rate
 against physical error rate for several code distances.
+`python examples/ghz_state.py` prepares a GHZ state, prints its stabilizers,
+and checks Z- and X-basis measurements, with and without noise, against
+what the stabilizers predict.
 
 Not there yet: noisy gates and measurements (circuit-level noise), detectors
 over many rounds, a matching decoder, logical gates.
